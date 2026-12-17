@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "deepdarkhud",
+  "version": "1.2.0",
+  "name": "Deep Dark HUD",
+  "description": "Shows whether sculk will hear you. Works only in the Deep Dark.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.deepdarkhud.DeepDarkHud"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
